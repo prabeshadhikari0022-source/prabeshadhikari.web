@@ -1,10 +1,10 @@
 {
-  "name": "Dear Sarkar — Nepal Road Pothole Bill",
-  "short_name": "Dear Sarkar",
-  "description": "Turn every road pothole jolt into an itemized bump bill for the Nepal Government.",
+  "name": "prabeshadhikari.web",
+  "short_name": "prabesh.web",
+  "description": "Personal web tools hub by Prabesh Adhikari, featuring Dear Sarkar (Nepal Road Pothole Bill).",
   "start_url": "./",
   "display": "standalone",
-  "background_color": "#0b0f17",
+  "background_color": "#090d16",
   "theme_color": "#dc143c",
   "orientation": "portrait-primary",
   "icons": [
